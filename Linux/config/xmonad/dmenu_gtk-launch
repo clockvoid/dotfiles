@@ -3,7 +3,7 @@
 system_desktop_files=$(ls /usr/share/applications)
 home_desktop_files=$(ls ~/.local/share/applications)
 
-desktop_files="$system_desktop_files'\n'$home_desktop_files"
+desktop_files=$(echo "$system_desktop_files'\n'$home_desktop_files" | awk -F '.' -v OFS='.' '/.*\.desktop/ {sub(/\.desktop$/,"");print}')
 
 target=$(echo "$desktop_files" | dmenu -fn 'monospace-11' -l 10 -i | tr -s '[:blank:]' | cut -d ' ' -f 2-)
 
