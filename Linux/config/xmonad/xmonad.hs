@@ -75,6 +75,8 @@ keyMaps =
     ("M-<F2>", spawn (configPath ++ "volume_down.sh")),
     ("M-<F3>", spawn (configPath ++ "volume_up.sh")),
     ("M-<F4>", spawn (configPath ++ "toggle_mic_mute.sh")),
+    ("M-<F5>", spawn "light -Us 'sysfs/backlight/intel_backlight' 5"),
+    ("M-<F6>", spawn "light -As 'sysfs/backlight/intel_backlight' 5"),
     ("M-z", sendMessage $ JumpToLayout "Tall"),
     ("M-x", sendMessage $ JumpToLayout "ThreeCol"),
     ("M-c", sendMessage $ JumpToLayout "Full"),
