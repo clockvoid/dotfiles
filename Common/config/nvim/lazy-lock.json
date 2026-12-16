@@ -20,7 +20,6 @@
   "nvim-base16": { "branch": "master", "commit": "9c56a279357d39b8d2f07089d925ee9914572ba5" },
   "nvim-cmp": { "branch": "main", "commit": "fe29aba4117227a6df637bc41e4b4fb4e98864a0" },
   "nvim-lspconfig": { "branch": "master", "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731" },
-  "previm": { "branch": "master", "commit": "62c86c63acd88f3f86e5613ce9396fd7ce269539" },
   "swift.vim": { "branch": "master", "commit": "75990ecbcaccae5cfb77fb847a7bfa0b925b858d" },
   "syntastic": { "branch": "master", "commit": "8d5e37c29cf5952fbf300b9230bffe424c61a488" },
   "vim-jsx-pretty": { "branch": "master", "commit": "6989f1663cc03d7da72b5ef1c03f87e6ddb70b41" },
